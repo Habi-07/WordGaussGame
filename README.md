@@ -8,3 +8,4 @@ This version removes the traditional ASCII art stages and instead uses a simple 
 * Input validation (only single alphabet letters allowed)
 * Replay option to play multiple rounds without restarting
 * Clean, modular code using functions
+This demonstrates my ability to use loops, conditionals, lists, sets, and functions to build an interactive program.
